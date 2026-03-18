@@ -69,8 +69,7 @@
 
     --sidebar-border: oklch(0.922 0 0);
 
-    --sidebar-ring: oklch(0.708 0 0)
-  }
+    --sidebar-ring: oklch(0.708 0 0)}
   .dark {
 
     --background: oklch(0.145 0 0);
@@ -133,12 +132,10 @@
 
     --sidebar-border: oklch(1 0 0 / 10%);
 
-    --sidebar-ring: oklch(0.556 0 0)
-  }
+    --sidebar-ring: oklch(0.556 0 0)}
   .theme {
 
-    --font-sans: var(--font-sans)
-  }
+    --font-sans: var(--font-sans)}
   * {
     @apply border-border outline-ring/50;
   }
