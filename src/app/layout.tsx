@@ -4,6 +4,8 @@ import "./globals.css";
 import { cn } from "@/lib/utils";
 import { ThemeProvider } from "@/provider/theme-provider";
 import { Toaster } from "@/components/ui/sonner";
+import {ClerkProvider} from "@clerk/nextjs"
+import {dark} from "@clerk/themes"
 
 const geistSans = localFont({
   src: "./fonts/GeistVF.woff",
@@ -27,7 +29,9 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
+
+    <ClerkProvider appearance={{baseTheme: dark}}>
+      <html
       lang="en"
       className={cn("font-sans", geistSans.variable)}
       suppressHydrationWarning
@@ -42,5 +46,8 @@ export default function RootLayout({
         </ThemeProvider>
       </body>
     </html>
+    </ClerkProvider>
+
+    
   );
 }
